@@ -1,8 +1,8 @@
 # TP : Serveur DHCP Kea avec stockage des baux dans MariaDB
 
-**Université Cheikh Anta Diop – École Supérieure Polytechnique**
-Département Génie Informatique – Licence 3 GLSI A – Module : Service réseau avancé
-Enseignant : Dr. KEBA GUEYE – Année 2026-2027
+**Université Cheikh Anta Diop - École Supérieure Polytechnique**
+Département Génie Informatique - Licence 3 GLSI A – Module : Service réseau avancé
+Enseignant : Dr. KEBA GUEYE - Année 2026-2027
 
 **Réalisé par :**
 
@@ -309,14 +309,6 @@ L'adresse, l'adresse MAC et le nom d'hôte correspondent au client. La date d'ex
 
 ---
 
-## Difficultés et adaptations
-
-| Point | Solution |
-|---|---|
-| Le sujet utilise `enp0s3` et `192.168.10.0/24`, mais la carte `enp0s3` est en accès par pont sur le réseau réel (`192.168.1.0/24`) et porte la connexion SSH | Ajout d'une 2e carte réseau en réseau interne (`enp0s8`, `192.168.10.1/24`) : Kea y distribue les adresses sans perturber le réseau réel |
-| La bibliothèque `libdhcp_mysql.so` du sujet n'existe pas | Le paquet fournit `libdhcp_mysql_cb.so` : c'est ce chemin qui est utilisé dans `kea-dhcp4.conf` |
-| Avertissement `MYSQL_OPT_RECONNECT is deprecated` dans le journal | Avertissement sans conséquence, dû à la bibliothèque MySQL utilisée : le service démarre normalement (`DHCP4_STARTED`) |
-| MariaDB déjà installé avant le TP | `apt install` ne le réinstalle pas : on enchaîne directement avec la création de la base |
 
 ## Conclusion
 
