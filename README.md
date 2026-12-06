@@ -1,12 +1,13 @@
 # TP : Serveur DHCP Kea avec stockage des baux dans MariaDB
 
 **Université Cheikh Anta Diop - École Supérieure Polytechnique**
-Département Génie Informatique - Licence 3 GLSI A – Module : Service réseau avancé
-Enseignant : Dr. KEBA GUEYE - Année 2026-2027
+Département Génie Informatique 
+Licence 3 GLSI A – Module : Service réseau avancé - Année 2026-2027
+Enseignant : Dr. KEBA GUEYE 
 
 **Réalisé par :**
 
-* El Hadji Makhtar DRAMÉ (serveur DHCP : Ubuntu sous VirtualBox, administré en SSH depuis Windows)
+* El Hadji Makhtar DRAMÉ (serveur DHCP : Ubuntu sous VirtualBox)
 
 ---
 
